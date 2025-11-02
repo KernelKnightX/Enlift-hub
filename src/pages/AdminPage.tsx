@@ -20,7 +20,7 @@ export default function AdminPage() {
   const [message, setMessage] = useState('');
 
   // Check if user is admin (you can modify this logic based on your admin user identification)
-  const isAdmin = user && userProfile && (user.email === 'admin@enlifhub.com' || user.email === 'harshjoshi91577@gmail.com' || user.email === 'harshjoshi91577@gmail.com' || userProfile.role === 'admin');
+  const isAdmin = user && userProfile && (user.email === 'admin@enlifhub.com' || user.email === 'harshjoshi91577@gmail.com' || user.email === 'harshcreates6@gmail.com' || userProfile.role === 'admin');
 
   useEffect(() => {
     if (isAdmin) {
